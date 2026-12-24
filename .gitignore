@@ -1,0 +1,8 @@
+# sql-snippets (harrybenn6) local ignores
+.cache/
+Thumbs.db
+.pytest_cache/
+.DS_Store
+*.swp
+*.db
+*.sqlite
